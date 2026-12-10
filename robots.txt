@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juliusanerson-code.github.io/macro-arena-hub-wing-b/sitemap.xml
